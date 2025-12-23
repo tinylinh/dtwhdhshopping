@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: public
+    schema: public
+    tables:
+      - name: stg_orders
+        description: "Raw sales data loaded from clean_sales.csv via load.py"

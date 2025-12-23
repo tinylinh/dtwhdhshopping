@@ -49,3 +49,4 @@ left join {{ ref('dim_customer') }} dc
     on o."Customer ID" = dc.customer_id
 left join {{ ref('dim_product') }} dp 
     on o."StockCode" = dp.stock_code
+    

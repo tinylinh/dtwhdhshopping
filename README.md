@@ -31,7 +31,8 @@ pip install pandas sqlalchemy psycopg2-binary streamlit plotly dbt-core dbt-post
 
 ## Step 3: Download dataset từ Kaggle
 
-1. Tạo file `~/.kaggle/kaggle.json` với API key.
+1. kaggle competitions list
+
 2. Download và giải nén:
 
 ```bash

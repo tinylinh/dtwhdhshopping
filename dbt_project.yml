@@ -1,0 +1,9 @@
+name: datawarehouse
+version: '1.0.0'
+profile: datawarehouse
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
