@@ -5,7 +5,15 @@ import plotly.data as pd_data
 from sqlalchemy import create_engine
 from dotenv import load_dotenv
 import os
+from utils.load_css import load_css   # ✅ THÊM
 
+st.set_page_config(
+    page_title="Sales Analysis",
+    page_icon="📈",
+    layout="wide"
+)
+
+load_css()   # ✅ THÊM
 load_dotenv()
 engine = create_engine(f'postgresql://{os.getenv("DB_USER")}:{os.getenv("DB_PASSWORD")}@{os.getenv("DB_HOST")}:{os.getenv("DB_PORT")}/{os.getenv("DB_NAME")}')
 

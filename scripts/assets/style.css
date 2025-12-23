@@ -1,0 +1,34 @@
+/* ===== GLOBAL ===== */
+.stApp {
+    background-color: #FFFFFF;
+}
+
+html, body, p, span, div, label,
+h1, h2, h3, h4, h5, h6 {
+    color: #111827 !important;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #0c0c0c;
+}
+
+/* Metric cards */
+div[data-testid="metric-container"] {
+    background-color: #080808;
+    border: 1px solid #0e0e0f;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+/* Tables */
+thead tr th {
+    background-color: #F3F4F6 !important;
+    color: #111827 !important;
+}
+
+/* Hide footer */
+footer {
+    visibility: hidden;
+}
